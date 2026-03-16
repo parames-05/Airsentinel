@@ -1,0 +1,66 @@
+# Python bytecode
+
+**pycache**/
+*.py[cod]
+*$py.class
+
+# Virtual environments
+
+venv/
+env/
+ENV/
+.venv/
+
+# Environment variables
+
+.env
+.env.*
+
+# Flask instance folders
+
+instance/
+
+# Uploaded files and processed datasets
+
+uploads/
+processed_data.csv
+
+# Model checkpoints (optional — remove if you want to track your model)
+
+# *.pkl
+
+# *.joblib
+
+# Logs
+
+*.log
+
+# Mac / Linux system junk
+
+.DS_Store
+Thumbs.db
+
+# VS Code / IDE files
+
+.vscode/
+.idea/
+
+# Build artifacts
+
+build/
+dist/
+*.egg-info/
+
+# Jupyter notebook checkpoints
+
+.ipynb_checkpoints/
+
+# Coverage / testing artifacts
+
+.coverage
+htmlcov/
+
+# Temporary files
+
+*.tmp
+*.temp
